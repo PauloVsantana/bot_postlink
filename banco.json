@@ -1,0 +1,155 @@
+{
+  "ideias": [
+    {
+      "tema": "Bastidores",
+      "texto": "Às 2h da manhã, 340 clientes caíram ao mesmo tempo. O problema não era a fibra.",
+      "usada": false
+    },
+    {
+      "tema": "Ferramenta",
+      "texto": "O NOC passava 1 hora por dia conferindo O.S. atrasadas na mão. Fiz um painel que faz isso sozinho.",
+      "usada": false
+    },
+    {
+      "tema": "Resultado do NOC",
+      "texto": "SLA de 98,9% não acontece por sorte. Três hábitos do nosso NOC que seguraram esse número.",
+      "usada": false
+    },
+    {
+      "tema": "Técnico",
+      "texto": "Sinal de ONU em -27 dBm: está bom ou não? Guia rápido para o N1 não abrir O.S. à toa.",
+      "usada": false
+    },
+    {
+      "tema": "Bastidores",
+      "texto": "Uma OLT cheia de ONUs em LOS de clientes que já cancelaram. Quanto isso custa em porta PON.",
+      "usada": false
+    },
+    {
+      "tema": "Carreira",
+      "texto": "Passei 9 anos em logística e estoque antes de entrar em telecom. Levo isso para o NOC até hoje.",
+      "usada": false
+    },
+    {
+      "tema": "Pergunta",
+      "texto": "Qual é o maior vilão do SLA no seu provedor: rompimento, agenda do técnico ou falta de material?",
+      "usada": false
+    },
+    {
+      "tema": "Ferramenta",
+      "texto": "O técnico em campo não precisa ligar para o NOC para saber o sinal da ONU. Ele pergunta ao bot.",
+      "usada": false
+    },
+    {
+      "tema": "Bastidores",
+      "texto": "Passagem de turno mal feita derruba SLA. Como a gente passa o plantão no NOC.",
+      "usada": false
+    },
+    {
+      "tema": "Liderança",
+      "texto": "Liderei um N1 com mais de 70 pessoas. O que eu faria diferente no treinamento.",
+      "usada": false
+    },
+    {
+      "tema": "Bastidores",
+      "texto": "Domingo e feriado é onde a escala quebra. Como resolvi as folgas compensatórias com um sistema simples.",
+      "usada": false
+    },
+    {
+      "tema": "Ferramenta",
+      "texto": "Cliente offline é cliente que vai ligar. Montei uma fila para a central ligar antes dele.",
+      "usada": false
+    },
+    {
+      "tema": "Técnico",
+      "texto": "Atenuação alta na PON nem sempre é fibra rompida. Os lugares onde eu olho primeiro.",
+      "usada": false
+    },
+    {
+      "tema": "Técnico",
+      "texto": "OSPF no MikroTik: o erro de configuração que mais aparece em provedor pequeno.",
+      "usada": false
+    },
+    {
+      "tema": "Liderança",
+      "texto": "Feedback no plantão da madrugada: como falar com quem está cansado sem desmotivar.",
+      "usada": false
+    },
+    {
+      "tema": "Ferramenta",
+      "texto": "Um script curto em Python que economiza tempo do time todo dia.",
+      "usada": false
+    },
+    {
+      "tema": "Carreira",
+      "texto": "Por que tirei MTCNA e MTCRE e o que mudou no meu dia a dia no NOC.",
+      "usada": false
+    },
+    {
+      "tema": "Bastidores",
+      "texto": "O chamado mais estranho que o NOC já recebeu e o que ele ensinou sobre atendimento.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "SLA de 98,9% não é sorte. É processo, gente treinada e alguém olhando o painel às 3h da manhã.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Rompimento não escolhe horário. O NOC também não.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Antes de perguntar onde rompeu, pergunte o que esses clientes têm em comum.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Todo script que eu escrevo começou com uma tarefa chata que alguém fazia na mão.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Liderar um N1 de 70 pessoas me ensinou: treinamento bom é o que vira hábito no dia seguinte.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Do estoque ao NOC: organização é a mesma, só muda o que a gente conta.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Cliente offline é cliente que vai ligar. Melhor ligar antes.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Automação boa é a que o time usa sem perceber que ela existe.",
+      "usada": true
+    },
+    {
+      "tema": "Frase",
+      "texto": "Passagem de turno é onde o incidente some ou é resolvido.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "MTCNA e MTCRE na parede. OSPF rodando na rede.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Um bom painel responde a pergunta antes de alguém fazer.",
+      "usada": false
+    },
+    {
+      "tema": "Frase",
+      "texto": "Escala justa é a que ninguém precisa reclamar no grupo.",
+      "usada": false
+    }
+  ],
+  "ultimo_post": "2026-12-05"
+}
