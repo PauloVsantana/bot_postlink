@@ -55,3 +55,35 @@ cd seu-repositorio
 python -m venv venv
 source venv/bin/activate  # No Windows: venv\Scripts\activate
 pip install pyTelegramBotAPI requests pillow python-dotenv imageio-ffmpeg
+
+# Obrigatórias
+TELEGRAM_TOKEN=seu_token_do_botfather
+MEU_CHAT_ID=0
+SENHA_POST=sua_senha_segura
+LINKEDIN_TOKEN=seu_access_token_do_linkedin
+PERSON_URN=urn:li:person:SEU_ID
+
+# Opcionais
+LINKEDIN_VERSION=202610
+LEMBRETES=1
+RODAPE_IMAGEM=Seu Nome · Seu Cargo
+GITHUB_URL=[https://github.com/seu-usuario](https://github.com/seu-usuario)
+DURACAO_VIDEO=15
+LINKEDIN_TOKEN_EXPIRA=2026-12-31
+LINKEDIN_CLIENT_ID=
+LINKEDIN_CLIENT_SECRET=
+
+Criação e PublicaçãoComandoDescrição/postarideiaSorteia uma ideia pronta com arte gerada e pede a senha para postar/ideiaExibe uma sugestão com botões interativos (trocar visual, ideia, agendar ou virar vídeo)/postarInicia um post do zero (texto, imagem, PDF ou vídeo)/carrosselRecebe várias imagens na ordem e gera um PDF multipágina/prontoFinaliza o rascunho atual, exibe a prévia e solicita a senha/cancelarDescarta o rascunho em andamento
+
+/link <URL>	Define um link para ser publicado no 1º comentário (use /link github para usar GITHUB_URL)
+/agendar <quando>	Agenda o rascunho (ex.: /agendar ter 07:45, /agendar amanhã 8h)
+/musica	Converte a imagem do rascunho em vídeo MP4 com música
+
+Comando	Descrição
+/agendados	Lista todos os posts na fila de agendamento
+/desagendar <N>	Cancela o agendamento de número N
+/ideias	Lista todas as ideias cadastradas no banco.json
+/novaideia <Tema> | <texto>	Adiciona uma nova ideia ao banco
+/apagarideia <N>	Remove a ideia de número N
+/rotina	Mostra o plano de postagens e sugestões da semana atual
+/status	Verifica a validade do token do LinkedIn, PERSON_URN, fila e músicas
